@@ -1,0 +1,3 @@
+from voice_loop.cli import main
+
+raise SystemExit(main())
